@@ -1,0 +1,171 @@
+ /* ========== БАЗОВЫЕ СТИЛИ ========== */
+
+* {
+    box-sizing: border-box;
+    
+    margin: 0;
+    padding: 0;
+}
+
+/* ========== CSS ПЕРЕМЕННЫЕ ========== */
+:root {
+    /* Основные цвета проекта */
+    --color-primary: #B1DCC0;        /* Мятный основной */
+    --color-primary-light: #C8E8D3;  /* Мятный светлый */
+    --color-primary-dark: #8FC9A3;   /* Мятный тёмный */
+    
+    /* Текст */
+    --color-text: #1A1D1D;                    /* Чёрный основной */
+    --color-text-secondary: rgba(0, 0, 0, 0.7); /* Текст вторичный */
+    --color-text-muted: rgba(0, 0, 0, 0.6);     /* Текст приглушённый */
+    
+    /* Фоновые цвета */
+    --color-background: #FFFFFF;     /* Белый */
+    --color-card-bg: #F2F2F2;        /* Серый фон */
+    
+    /* Акцентные цвета */
+    --color-yellow: #FED42B;         /* Жёлтый основной */
+    --color-yellow-light: #FEE47C;   /* Жёлтый светлый */
+    
+    /* Служебные цвета */
+    --color-border: rgba(0, 0, 0, 0.08);
+    --color-shadow: rgba(0, 0, 0, 0.06);
+    --color-overlay: rgba(0, 0, 0, 0.7);
+    
+    /* Размеры шрифтов */
+    --font-size-base: 16px;
+    --font-size-small: 14px;
+    --font-size-large: 18px;
+    --font-size-xlarge: 2rem;
+    --font-size-xxlarge: 2.5rem;
+    
+    /* Семейства шрифтов */
+    --font-family-text: 'YS Text', Helvetica, Arial, sans-serif;
+    --font-family-display: 'YS Display', Helvetica, Arial, sans-serif;
+    
+    /* Радиусы скругления */
+    --border-radius-small: 8px;
+    --border-radius-medium: 12px;
+    --border-radius-large: 16px;
+    --border-radius-xlarge: 24px;
+    
+    /* Тени */
+    --shadow-small: 0 2px 4px rgba(0, 0, 0, 0.2);
+    --shadow-medium: 0 4px 20px var(--color-shadow);
+    --shadow-large: 0 10px 40px rgba(0, 0, 0, 0.3);
+    
+    /* Переходы */
+    --transition-fast: 0.1s ease-out;
+    --transition-normal: 0.2s ease;
+    --transition-slow: 0.3s ease;
+}
+
+/* ========== ШРИФТЫ YANDEX SANS ========== */
+
+/* YS Text - Light (300) */
+@font-face {
+    font-family: 'YS Text';
+    font-weight: 300;
+    font-style: normal;
+    font-stretch: normal;
+    font-display: swap;
+    
+    src: url('https://yastatic.net/s3/home/fonts/ys/4/text-light.woff2') format('woff2'),
+         url('https://yastatic.net/s3/home/fonts/ys/4/text-light.woff') format('woff');
+}
+
+/* YS Text - Regular (400) */
+@font-face {
+    font-family: 'YS Text';
+    font-weight: 400;
+    font-style: normal;
+    font-stretch: normal;
+    font-display: swap;
+    
+    src: url('https://yastatic.net/s3/home/fonts/ys/4/text-regular.woff2') format('woff2'),
+         url('https://yastatic.net/s3/home/fonts/ys/4/text-regular.woff') format('woff');
+}
+
+/* YS Text - Medium (500) */
+@font-face {
+    font-family: 'YS Text';
+    font-weight: 500;
+    font-style: normal;
+    font-stretch: normal;
+    font-display: swap;
+    
+    src: url('https://yastatic.net/s3/home/fonts/ys/4/text-medium.woff2') format('woff2'),
+         url('https://yastatic.net/s3/home/fonts/ys/4/text-medium.woff') format('woff');
+}
+
+/* YS Text - Bold (600) */
+@font-face {
+    font-family: 'YS Text';
+    font-weight: 600;
+    font-style: normal;
+    font-stretch: normal;
+    font-display: swap;
+    
+    src: url('https://yastatic.net/s3/home/fonts/ys/4/text-bold.woff2') format('woff2'),
+         url('https://yastatic.net/s3/home/fonts/ys/4/text-bold.woff') format('woff');
+}
+
+/* YS Text - Bold (700) */
+@font-face {
+    font-family: 'YS Text';
+    font-weight: 700;
+    font-style: normal;
+    font-stretch: normal;
+    font-display: swap;
+    
+    src: url('https://yastatic.net/s3/home/fonts/ys/4/text-bold.woff2') format('woff2'),
+         url('https://yastatic.net/s3/home/fonts/ys/4/text-bold.woff') format('woff');
+}
+
+/* YS Display - Regular (400) */
+@font-face {
+    font-family: 'YS Display';
+    font-weight: 400;
+    font-style: normal;
+    font-stretch: normal;
+    font-display: swap;
+    
+    src: url('https://yastatic.net/s3/home/fonts/ys/4/display-regular.woff2') format('woff2'),
+         url('https://yastatic.net/s3/home/fonts/ys/4/display-regular.woff') format('woff');
+}
+
+/* YS Display - Medium (500) */
+@font-face {
+    font-family: 'YS Display';
+    font-weight: 500;
+    font-style: normal;
+    font-stretch: normal;
+    font-display: swap;
+    
+    src: url('https://yastatic.net/s3/home/fonts/ys/4/display-medium.woff2') format('woff2'),
+         url('https://yastatic.net/s3/home/fonts/ys/4/display-medium.woff') format('woff');
+}
+
+/* YS Display - Bold (600) */
+@font-face {
+    font-family: 'YS Display';
+    font-weight: 600;
+    font-style: normal;
+    font-stretch: normal;
+    font-display: swap;
+    
+    src: url('https://yastatic.net/s3/home/fonts/ys/4/display-bold.woff2') format('woff2'),
+         url('https://yastatic.net/s3/home/fonts/ys/4/display-bold.woff') format('woff');
+}
+
+/* YS Display - Bold (700) */
+@font-face {
+    font-family: 'YS Display';
+    font-weight: 700;
+    font-style: normal;
+    font-stretch: normal;
+    font-display: swap;
+    
+    src: url('https://yastatic.net/s3/home/fonts/ys/4/display-bold.woff2') format('woff2'),
+         url('https://yastatic.net/s3/home/fonts/ys/4/display-bold.woff') format('woff');
+}
