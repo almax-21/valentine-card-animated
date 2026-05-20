@@ -10,9 +10,10 @@
 /* ========== CSS ПЕРЕМЕННЫЕ ========== */
 :root {
     /* Основные цвета проекта */
-    --color-primary: #B1DCC0;        /* Мятный основной */
-    --color-primary-light: #C8E8D3;  /* Мятный светлый */
-    --color-primary-dark: #8FC9A3;   /* Мятный тёмный */
+    --color-primary: #FCF99C;        /* Жёлтый основной (конверт) */
+    --color-primary-light: #FF551F;  /* Оранжево-красный (клапан) */
+    --color-primary-dark: #FF551F;   /* Оранжево-красный (акцент) */
+    --color-shadow-accent: #A9A9A9;  /* Серый (тень) */
     
     /* Текст */
     --color-text: #1A1D1D;                    /* Чёрный основной */
